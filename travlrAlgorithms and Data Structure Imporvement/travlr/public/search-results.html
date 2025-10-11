@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Search Results - Travlr Getaways</title>
+  <link rel="stylesheet" href="css/style.css" type="text/css">
+</head>
+<body>
+  <div id="background">
+    <div id="page">
+
+      <!-- Header -->
+      <div id="header">
+        <div id="logo">
+          <a href="index.html"><img src="images/logo.png" alt="LOGO" height="100" width="200"></a>
+        </div>
+        <div id="navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="/travel">Travel</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="meals.html">Meals</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Search Box -->
+        <div id="header-search">
+          <form action="/search-results.html" method="get">
+            <input type="text" name="q" placeholder="Search...">
+            <button type="submit">Go</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Contents -->
+      <div id="contents">
+        <div class="box">
+          <div>
+            <div class="body">
+              <h1>Search Results</h1>
+              <div id="results">
+                <!-- Search results will be populated here dynamically -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div id="footer">
+        <div>
+          <ul class="navigation">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="/travel">Travel</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="meals.html">Meals</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div id="connect">
+            <a href="http://pinterest.com/fwtemplates/" target="_blank" class="pinterest"></a>
+            <a href="http://freewebsitetemplates.com/go/facebook/" target="_blank" class="facebook"></a>
+            <a href="http://freewebsitetemplates.com/go/twitter/" target="_blank" class="twitter"></a>
+            <a href="http://freewebsitetemplates.com/go/googleplus/" target="_blank" class="googleplus"></a>
+          </div>
+        </div>
+        <p>© 2023 by Travlr Getaways. All Rights Reserved</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="search-data.js"></script>
+  <script src="search-results.js"></script>
+</body>
+</html>
